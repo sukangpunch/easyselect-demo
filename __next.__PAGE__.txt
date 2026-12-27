@@ -1,8 +1,9 @@
 1:"$Sreact.fragment"
-2:I[7645,["/easyselect-demo/_next/static/chunks/25pvhfxjoibwh.js","/easyselect-demo/_next/static/chunks/2e9r51fuhp6t5.js"],"SidebarProvider"]
-3:I[58484,["/easyselect-demo/_next/static/chunks/25pvhfxjoibwh.js","/easyselect-demo/_next/static/chunks/2e9r51fuhp6t5.js"],"DemoShell"]
-4:I[76276,["/easyselect-demo/_next/static/chunks/25pvhfxjoibwh.js","/easyselect-demo/_next/static/chunks/2e9r51fuhp6t5.js"],"default"]
-5:I[97367,["/easyselect-demo/_next/static/chunks/05-c3ty_6dwfk.js","/easyselect-demo/_next/static/chunks/33u59vf_8xpd-.js"],"OutletBoundary"]
-6:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"initialCollapsed":true,"initialHasPreference":false,"children":["$","$L3",null,{"children":["$","$L4",null,{}]}]}],[["$","script","script-0",{"src":"/easyselect-demo/_next/static/chunks/25pvhfxjoibwh.js","async":true}],["$","script","script-1",{"src":"/easyselect-demo/_next/static/chunks/2e9r51fuhp6t5.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xwIg459VX4fm3LLyc8Wuk"}
-7:null
+2:I[47257,["/easyselect-demo/_next/static/chunks/05-c3ty_6dwfk.js","/easyselect-demo/_next/static/chunks/33u59vf_8xpd-.js"],"ClientPageRoot"]
+3:I[36574,["/easyselect-demo/_next/static/chunks/2vty-vgj4d6h2.js","/easyselect-demo/_next/static/chunks/0reiytgwmf8p-.js","/easyselect-demo/_next/static/chunks/2vly0htf94aq2.js"],"default"]
+6:I[97367,["/easyselect-demo/_next/static/chunks/05-c3ty_6dwfk.js","/easyselect-demo/_next/static/chunks/33u59vf_8xpd-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/easyselect-demo/_next/static/chunks/2vty-vgj4d6h2.js","async":true}],["$","script","script-1",{"src":"/easyselect-demo/_next/static/chunks/0reiytgwmf8p-.js","async":true}],["$","script","script-2",{"src":"/easyselect-demo/_next/static/chunks/2vly0htf94aq2.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"UoVtTp8KV202IZ3oiMFrA"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
